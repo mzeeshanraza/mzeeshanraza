@@ -61,10 +61,9 @@ flowchart LR
 | Project | What it is | Stack |
 |---|---|---|
 | **SunCrew CRM** *(private · SaaS product)* | Multi-tenant platform for solar-cleaning companies: clients, contracts, visit scheduling, invoicing, payments, payroll, attendance, sales pipeline, GPS-enabled field PWA | Next.js · TypeScript · PostgreSQL |
-| [**fullstack-ecommerce-nextjs**](https://github.com/mzeeshanraza/fullstack-ecommerce-nextjs) | Production-ready storefront + admin: cart, checkout, orders, Stripe payments | Next.js 16 · Prisma · PostgreSQL · Stripe · BetterAuth |
 | **Finance & Payroll System** *(private)* | Revenues, expenses, salaries, subscriptions and financial reports in one dashboard | Laravel · MySQL |
 | **LMS & Coaching Platform** *(private · client)* | Course delivery, verifiable certificates, session booking with Microsoft Teams integration | WordPress · WooCommerce · LearnDash · PHP |
-| [**ebook-library-api**](https://github.com/mzeeshanraza/ebook-library-api) | REST API with auth, uploads and layered architecture | Node.js · Express · TypeScript · MongoDB |
+| [**ebook-library-api**](https://github.com/mzeeshanraza/ebook-library-api) | REST API with user auth, CRUD and middleware-based architecture | Node.js · Express · TypeScript · MongoDB |
 
 > Most of my production work is under client NDAs — happy to walk through architecture on a call.
 
@@ -77,19 +76,7 @@ flowchart LR
 ### 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mzeeshanraza&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mzeeshanraza&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=mzeeshanraza&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mzeeshanraza/mzeeshanraza/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/mzeeshanraza/mzeeshanraza/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-  </picture>
 </p>
 
 ### 💬 Talk to me about
