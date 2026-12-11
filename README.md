@@ -63,7 +63,8 @@ flowchart LR
 | **SunCrew CRM** *(private · SaaS product)* | Multi-tenant platform for solar-cleaning companies: clients, contracts, visit scheduling, invoicing, payments, payroll, attendance, sales pipeline, GPS-enabled field PWA | Next.js · TypeScript · PostgreSQL |
 | **Finance & Payroll System** *(private)* | Revenues, expenses, salaries, subscriptions and financial reports in one dashboard | Laravel · MySQL |
 | **LMS & Coaching Platform** *(private · client)* | Course delivery, verifiable certificates, session booking with Microsoft Teams integration | WordPress · WooCommerce · LearnDash · PHP |
-| [**ebook-library-api**](https://github.com/mzeeshanraza/ebook-library-api) | REST API with user auth, CRUD and middleware-based architecture | Node.js · Express · TypeScript · MongoDB |
+| [**redux-shopping-cart**](https://github.com/mzeeshanraza/redux-shopping-cart) | Shopping cart with global state, routing and live product data | React · Redux Toolkit · Tailwind |
+| [**ebook-library-api**](https://github.com/mzeeshanraza/ebook-library-api) | REST API with JWT auth, bcrypt password hashing and global error handling | Node.js · Express · TypeScript · MongoDB |
 
 > Most of my production work is under client NDAs — happy to walk through architecture on a call.
 
