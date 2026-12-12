@@ -6,7 +6,6 @@
   <a href="https://www.linkedin.com/in/mzeeshanraza"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20PK-555?style=for-the-badge" alt="Karachi, Pakistan" />
   <img src="https://img.shields.io/badge/Open%20to-Contract%20%26%20Remote-2ea44f?style=for-the-badge" alt="Open to contract and remote work" />
-  <img src="https://komarev.com/ghpvc/?username=mzeeshanraza&style=for-the-badge&color=0e75b6&label=Profile+views" alt="Profile views" />
 </p>
 
 </div>
