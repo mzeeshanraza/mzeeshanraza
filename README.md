@@ -59,7 +59,6 @@ flowchart LR
 
 | Project | What it is | Stack |
 |---|---|---|
-| **SunCrew CRM** *(private · SaaS product)* | Multi-tenant platform for solar-cleaning companies: clients, contracts, visit scheduling, invoicing, payments, payroll, attendance, sales pipeline, GPS-enabled field PWA | Next.js · TypeScript · PostgreSQL |
 | **Finance & Payroll System** *(private)* | Revenues, expenses, salaries, subscriptions and financial reports in one dashboard | Laravel · MySQL |
 | **LMS & Coaching Platform** *(private · client)* | Course delivery, verifiable certificates, session booking with Microsoft Teams integration | WordPress · WooCommerce · LearnDash · PHP |
 | [**redux-shopping-cart**](https://github.com/mzeeshanraza/redux-shopping-cart) | Shopping cart with global state, routing and live product data | React · Redux Toolkit · Tailwind |
@@ -69,9 +68,8 @@ flowchart LR
 
 ### 🔨 Currently building
 
-- **SunCrew CRM** — subscription SaaS for solar service companies
-- **BakeMate POS** — offline-first desktop POS for bakeries & sweet shops
-- **Auto Workshop System** — offline-first job-card, inventory & billing system for car/bike workshops
+- **AI agents & automation** — LLM-powered workflows that take repetitive work off small teams
+- **AWS architecture** — preparing for the Solutions Architect – Associate certification
 
 ### 📈 GitHub activity
 
