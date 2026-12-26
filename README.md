@@ -59,8 +59,8 @@ flowchart LR
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Finance & Payroll System** *(private)* | Revenues, expenses, salaries, subscriptions and financial reports in one dashboard | Next.js · TypeScript |
-| **LMS & Coaching Platform** *(private · client)* | Course delivery, verifiable certificates, session booking with Microsoft Teams integration | Next.js · TypeScript |
+| **Finance & Payroll System** *(private)* | Revenues, expenses, salaries, subscriptions and financial reports in one dashboard | Next.js · React · TypeScript |
+| **LMS & Coaching Platform** *(private · client)* | Course delivery, verifiable certificates, session booking with Microsoft Teams integration | Next.js · TypeScript · Microsoft Teams |
 | [**redux-shopping-cart**](https://github.com/mzeeshanraza/redux-shopping-cart) | Shopping cart with global state, routing and live product data | React · Redux Toolkit · Tailwind |
 | [**ebook-library-api**](https://github.com/mzeeshanraza/ebook-library-api) | REST API with JWT auth, bcrypt password hashing and global error handling | Node.js · Express · TypeScript · MongoDB |
 
